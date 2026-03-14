@@ -18,7 +18,3 @@ An interactive, multi-page web application designed to explore, visualize, and a
 - **Visualizations:** Plotly Express, Plotly Graph Objects
 - **Formatting:** Streamlit Option Menu
 
-## 🔧 Installation & Setup
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/spotify-pulse-analytics.git](https://github.com/your-username/spotify-pulse-analytics.git)
